@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T03:47:06.801Z",
+  "generatedAt": "2026-11-29T13:29:50.565Z",
   "feeds": [
     {
       "id": "bbc-world",
       "name": "BBC News",
       "ok": true,
-      "items": 22
+      "items": 21
     },
     {
       "id": "bbc-africa",
@@ -102,88 +102,76 @@
     {
       "id": "gnews-russia-ukraine",
       "name": "Google News",
-      "ok": false,
-      "items": 0,
-      "error": "Status code 503"
+      "ok": true,
+      "items": 100
     },
     {
       "id": "gnews-israel-palestine",
       "name": "Google News",
-      "ok": false,
-      "items": 0,
-      "error": "Status code 503"
+      "ok": true,
+      "items": 100
     },
     {
       "id": "gnews-iran",
       "name": "Google News",
-      "ok": false,
-      "items": 0,
-      "error": "Status code 503"
+      "ok": true,
+      "items": 100
     },
     {
       "id": "gnews-sudan",
       "name": "Google News",
-      "ok": false,
-      "items": 0,
-      "error": "Status code 503"
+      "ok": true,
+      "items": 47
     },
     {
       "id": "gnews-myanmar",
       "name": "Google News",
-      "ok": false,
-      "items": 0,
-      "error": "Status code 503"
+      "ok": true,
+      "items": 100
     },
     {
       "id": "gnews-sahel",
       "name": "Google News",
-      "ok": false,
-      "items": 0,
-      "error": "Status code 503"
+      "ok": true,
+      "items": 6
     },
     {
       "id": "gnews-drc",
       "name": "Google News",
-      "ok": false,
-      "items": 0,
-      "error": "Status code 503"
+      "ok": true,
+      "items": 63
     },
     {
       "id": "gnews-yemen",
       "name": "Google News",
-      "ok": false,
-      "items": 0,
-      "error": "Status code 503"
+      "ok": true,
+      "items": 100
     },
     {
       "id": "gnews-syria",
       "name": "Google News",
-      "ok": false,
-      "items": 0,
-      "error": "Status code 503"
+      "ok": true,
+      "items": 100
     },
     {
       "id": "gnews-haiti",
       "name": "Google News",
-      "ok": false,
-      "items": 0,
-      "error": "Status code 503"
+      "ok": true,
+      "items": 100
     },
     {
       "id": "gnews-korea",
       "name": "Google News",
-      "ok": false,
-      "items": 0,
-      "error": "Status code 503"
+      "ok": true,
+      "items": 100
     },
     {
       "id": "gnews-india-pakistan",
       "name": "Google News",
-      "ok": false,
-      "items": 0,
-      "error": "Status code 503"
+      "ok": true,
+      "items": 100
     }
   ],
   "totalArticles": 3000,
-  "newArticles": 38
+  "newArticles": 647
 }
