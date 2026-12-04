@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-03T05:10:43.186Z",
+  "generatedAt": "2026-12-04T06:02:06.334Z",
   "feeds": [
     {
       "id": "bbc-world",
       "name": "BBC News",
       "ok": true,
-      "items": 30
+      "items": 38
     },
     {
       "id": "bbc-africa",
       "name": "BBC News",
       "ok": true,
-      "items": 34
+      "items": 31
     },
     {
       "id": "bbc-asia",
@@ -29,7 +29,7 @@
       "id": "bbc-middle-east",
       "name": "BBC News",
       "ok": true,
-      "items": 29
+      "items": 32
     },
     {
       "id": "bbc-latin-america",
@@ -41,7 +41,7 @@
       "id": "bbc-us-canada",
       "name": "BBC News",
       "ok": true,
-      "items": 25
+      "items": 27
     },
     {
       "id": "bbc-australia",
@@ -66,7 +66,7 @@
       "id": "dw-world",
       "name": "DW",
       "ok": true,
-      "items": 13
+      "items": 11
     },
     {
       "id": "france24",
@@ -102,76 +102,88 @@
     {
       "id": "gnews-russia-ukraine",
       "name": "Google News",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "Status code 429"
     },
     {
       "id": "gnews-israel-palestine",
       "name": "Google News",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "id": "gnews-iran",
       "name": "Google News",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "Status code 429"
     },
     {
       "id": "gnews-sudan",
       "name": "Google News",
-      "ok": true,
-      "items": 99
+      "ok": false,
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "id": "gnews-myanmar",
       "name": "Google News",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "id": "gnews-sahel",
       "name": "Google News",
-      "ok": true,
-      "items": 6
+      "ok": false,
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "id": "gnews-drc",
       "name": "Google News",
-      "ok": true,
-      "items": 89
+      "ok": false,
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "id": "gnews-yemen",
       "name": "Google News",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "id": "gnews-syria",
       "name": "Google News",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "Status code 429"
     },
     {
       "id": "gnews-haiti",
       "name": "Google News",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "Status code 429"
     },
     {
       "id": "gnews-korea",
       "name": "Google News",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "Status code 503"
     },
     {
       "id": "gnews-india-pakistan",
       "name": "Google News",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "Status code 429"
     }
   ],
   "totalArticles": 3000,
-  "newArticles": 969
+  "newArticles": 159
 }
