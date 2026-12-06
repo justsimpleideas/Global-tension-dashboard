@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T22:20:54.841Z",
+  "generatedAt": "2026-12-06T04:00:00.208Z",
   "feeds": [
     {
       "id": "bbc-world",
       "name": "BBC News",
       "ok": true,
-      "items": 24
+      "items": 23
     },
     {
       "id": "bbc-africa",
@@ -121,7 +121,7 @@
       "id": "gnews-sudan",
       "name": "Google News",
       "ok": true,
-      "items": 83
+      "items": 75
     },
     {
       "id": "gnews-myanmar",
@@ -173,5 +173,5 @@
     }
   ],
   "totalArticles": 3000,
-  "newArticles": 460
+  "newArticles": 217
 }
