@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-11T16:29:52.308Z",
+  "generatedAt": "2026-12-12T08:48:53.059Z",
   "feeds": [
     {
       "id": "bbc-world",
       "name": "BBC News",
       "ok": true,
-      "items": 25
+      "items": 29
     },
     {
       "id": "bbc-africa",
       "name": "BBC News",
       "ok": true,
-      "items": 42
+      "items": 43
     },
     {
       "id": "bbc-asia",
@@ -133,7 +133,7 @@
       "id": "gnews-sahel",
       "name": "Google News",
       "ok": true,
-      "items": 8
+      "items": 9
     },
     {
       "id": "gnews-drc",
@@ -173,5 +173,5 @@
     }
   ],
   "totalArticles": 3000,
-  "newArticles": 769
+  "newArticles": 681
 }
