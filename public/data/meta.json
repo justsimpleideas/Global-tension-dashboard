@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-14T05:43:02.556Z",
+  "generatedAt": "2026-12-15T02:04:06.490Z",
   "feeds": [
     {
       "id": "bbc-world",
       "name": "BBC News",
       "ok": true,
-      "items": 32
+      "items": 27
     },
     {
       "id": "bbc-africa",
       "name": "BBC News",
       "ok": true,
-      "items": 33
+      "items": 32
     },
     {
       "id": "bbc-asia",
@@ -23,13 +23,13 @@
       "id": "bbc-europe",
       "name": "BBC News",
       "ok": true,
-      "items": 31
+      "items": 33
     },
     {
       "id": "bbc-middle-east",
       "name": "BBC News",
       "ok": true,
-      "items": 28
+      "items": 27
     },
     {
       "id": "bbc-latin-america",
@@ -41,7 +41,7 @@
       "id": "bbc-us-canada",
       "name": "BBC News",
       "ok": true,
-      "items": 31
+      "items": 27
     },
     {
       "id": "bbc-australia",
@@ -66,7 +66,7 @@
       "id": "dw-world",
       "name": "DW",
       "ok": true,
-      "items": 12
+      "items": 11
     },
     {
       "id": "france24",
@@ -121,25 +121,26 @@
       "id": "gnews-sudan",
       "name": "Google News",
       "ok": true,
-      "items": 59
+      "items": 75
     },
     {
       "id": "gnews-myanmar",
       "name": "Google News",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "Status code 429"
     },
     {
       "id": "gnews-sahel",
       "name": "Google News",
       "ok": true,
-      "items": 5
+      "items": 8
     },
     {
       "id": "gnews-drc",
       "name": "Google News",
       "ok": true,
-      "items": 58
+      "items": 53
     },
     {
       "id": "gnews-yemen",
@@ -173,5 +174,5 @@
     }
   ],
   "totalArticles": 3000,
-  "newArticles": 708
+  "newArticles": 814
 }
