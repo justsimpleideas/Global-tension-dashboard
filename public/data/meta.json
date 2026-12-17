@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-17T01:26:55.350Z",
+  "generatedAt": "2026-12-17T08:33:43.783Z",
   "feeds": [
     {
       "id": "bbc-world",
       "name": "BBC News",
       "ok": true,
-      "items": 28
+      "items": 32
     },
     {
       "id": "bbc-africa",
       "name": "BBC News",
       "ok": true,
-      "items": 31
+      "items": 30
     },
     {
       "id": "bbc-asia",
       "name": "BBC News",
       "ok": true,
-      "items": 17
+      "items": 16
     },
     {
       "id": "bbc-europe",
       "name": "BBC News",
       "ok": true,
-      "items": 27
+      "items": 23
     },
     {
       "id": "bbc-middle-east",
@@ -41,7 +41,7 @@
       "id": "bbc-us-canada",
       "name": "BBC News",
       "ok": true,
-      "items": 25
+      "items": 26
     },
     {
       "id": "bbc-australia",
@@ -97,7 +97,7 @@
       "id": "allafrica",
       "name": "AllAfrica",
       "ok": true,
-      "items": 32
+      "items": 33
     },
     {
       "id": "gnews-russia-ukraine",
@@ -133,14 +133,13 @@
       "id": "gnews-sahel",
       "name": "Google News",
       "ok": true,
-      "items": 20
+      "items": 19
     },
     {
       "id": "gnews-drc",
       "name": "Google News",
-      "ok": false,
-      "items": 0,
-      "error": "Status code 429"
+      "ok": true,
+      "items": 76
     },
     {
       "id": "gnews-yemen",
@@ -174,5 +173,5 @@
     }
   ],
   "totalArticles": 3000,
-  "newArticles": 348
+  "newArticles": 428
 }
