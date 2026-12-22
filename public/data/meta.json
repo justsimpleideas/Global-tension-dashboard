@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T02:43:12.677Z",
+  "generatedAt": "2026-12-22T10:26:32.478Z",
   "feeds": [
     {
       "id": "bbc-world",
       "name": "BBC News",
       "ok": true,
-      "items": 37
+      "items": 28
     },
     {
       "id": "bbc-africa",
@@ -23,13 +23,13 @@
       "id": "bbc-europe",
       "name": "BBC News",
       "ok": true,
-      "items": 26
+      "items": 23
     },
     {
       "id": "bbc-middle-east",
       "name": "BBC News",
       "ok": true,
-      "items": 31
+      "items": 30
     },
     {
       "id": "bbc-latin-america",
@@ -41,7 +41,7 @@
       "id": "bbc-us-canada",
       "name": "BBC News",
       "ok": true,
-      "items": 31
+      "items": 22
     },
     {
       "id": "bbc-australia",
@@ -97,7 +97,7 @@
       "id": "allafrica",
       "name": "AllAfrica",
       "ok": true,
-      "items": 30
+      "items": 32
     },
     {
       "id": "gnews-russia-ukraine",
@@ -157,7 +157,7 @@
       "id": "gnews-haiti",
       "name": "Google News",
       "ok": true,
-      "items": 90
+      "items": 99
     },
     {
       "id": "gnews-korea",
@@ -173,5 +173,5 @@
     }
   ],
   "totalArticles": 3000,
-  "newArticles": 348
+  "newArticles": 551
 }
