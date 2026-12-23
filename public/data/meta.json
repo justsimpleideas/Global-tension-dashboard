@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:15:48.704Z",
+  "generatedAt": "2026-12-23T03:24:37.722Z",
   "feeds": [
     {
       "id": "bbc-world",
@@ -41,7 +41,7 @@
       "id": "bbc-us-canada",
       "name": "BBC News",
       "ok": true,
-      "items": 24
+      "items": 25
     },
     {
       "id": "bbc-australia",
@@ -133,7 +133,7 @@
       "id": "gnews-sahel",
       "name": "Google News",
       "ok": true,
-      "items": 36
+      "items": 11
     },
     {
       "id": "gnews-drc",
@@ -173,5 +173,5 @@
     }
   ],
   "totalArticles": 3000,
-  "newArticles": 353
+  "newArticles": 211
 }
