@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:58:29.521Z",
+  "generatedAt": "2026-12-26T02:24:19.459Z",
   "feeds": [
     {
       "id": "bbc-world",
@@ -11,7 +11,7 @@
       "id": "bbc-africa",
       "name": "BBC News",
       "ok": true,
-      "items": 34
+      "items": 35
     },
     {
       "id": "bbc-asia",
@@ -173,5 +173,5 @@
     }
   ],
   "totalArticles": 3000,
-  "newArticles": 279
+  "newArticles": 209
 }
