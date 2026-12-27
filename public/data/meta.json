@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-27T07:21:50.939Z",
+  "generatedAt": "2026-12-27T15:25:41.966Z",
   "feeds": [
     {
       "id": "bbc-world",
       "name": "BBC News",
       "ok": true,
-      "items": 32
+      "items": 26
     },
     {
       "id": "bbc-africa",
       "name": "BBC News",
       "ok": true,
-      "items": 35
+      "items": 30
     },
     {
       "id": "bbc-asia",
@@ -157,7 +157,7 @@
       "id": "gnews-haiti",
       "name": "Google News",
       "ok": true,
-      "items": 68
+      "items": 75
     },
     {
       "id": "gnews-korea",
@@ -173,5 +173,5 @@
     }
   ],
   "totalArticles": 3000,
-  "newArticles": 306
+  "newArticles": 528
 }
