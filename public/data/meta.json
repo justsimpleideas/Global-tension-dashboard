@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:52:40.023Z",
+  "generatedAt": "2026-12-29T03:45:34.020Z",
   "feeds": [
     {
       "id": "bbc-world",
@@ -11,7 +11,7 @@
       "id": "bbc-africa",
       "name": "BBC News",
       "ok": true,
-      "items": 31
+      "items": 32
     },
     {
       "id": "bbc-asia",
@@ -96,8 +96,9 @@
     {
       "id": "allafrica",
       "name": "AllAfrica",
-      "ok": true,
-      "items": 31
+      "ok": false,
+      "items": 0,
+      "error": "connect ECONNREFUSED 173.203.36.104:443"
     },
     {
       "id": "gnews-russia-ukraine",
@@ -139,7 +140,7 @@
       "id": "gnews-drc",
       "name": "Google News",
       "ok": true,
-      "items": 75
+      "items": 74
     },
     {
       "id": "gnews-yemen",
@@ -157,7 +158,7 @@
       "id": "gnews-haiti",
       "name": "Google News",
       "ok": true,
-      "items": 89
+      "items": 94
     },
     {
       "id": "gnews-korea",
@@ -173,5 +174,5 @@
     }
   ],
   "totalArticles": 3000,
-  "newArticles": 702
+  "newArticles": 314
 }
