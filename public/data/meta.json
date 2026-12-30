@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-30T01:54:55.565Z",
+  "generatedAt": "2026-12-30T09:29:31.088Z",
   "feeds": [
     {
       "id": "bbc-world",
       "name": "BBC News",
       "ok": true,
-      "items": 28
+      "items": 31
     },
     {
       "id": "bbc-africa",
       "name": "BBC News",
       "ok": true,
-      "items": 32
+      "items": 31
     },
     {
       "id": "bbc-asia",
@@ -29,13 +29,13 @@
       "id": "bbc-middle-east",
       "name": "BBC News",
       "ok": true,
-      "items": 29
+      "items": 31
     },
     {
       "id": "bbc-latin-america",
       "name": "BBC News",
       "ok": true,
-      "items": 15
+      "items": 18
     },
     {
       "id": "bbc-us-canada",
@@ -139,7 +139,7 @@
       "id": "gnews-drc",
       "name": "Google News",
       "ok": true,
-      "items": 62
+      "items": 59
     },
     {
       "id": "gnews-yemen",
@@ -173,5 +173,5 @@
     }
   ],
   "totalArticles": 3000,
-  "newArticles": 301
+  "newArticles": 518
 }
