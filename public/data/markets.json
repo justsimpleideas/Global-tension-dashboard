@@ -1,27 +1,15 @@
 {
-  "generatedAt": "2026-12-30T17:44:29.879Z",
+  "generatedAt": "2026-12-30T23:43:52.510Z",
   "source": "FRED (EIA daily spot prices)",
   "oil": [
     {
       "id": "brent",
       "name": "Brent Crude",
       "unit": "USD/bbl",
-      "latest": 93.05,
-      "change": 1.04,
-      "changePct": 1.13,
+      "latest": 88.09,
+      "change": -2.02,
+      "changePct": -2.24,
       "series": [
-        {
-          "date": "2026-09-22",
-          "close": 114.89
-        },
-        {
-          "date": "2026-09-23",
-          "close": 117.45
-        },
-        {
-          "date": "2026-09-24",
-          "close": 120.92
-        },
         {
           "date": "2026-09-25",
           "close": 116.01
@@ -273,6 +261,18 @@
         {
           "date": "2026-12-22",
           "close": 93.05
+        },
+        {
+          "date": "2026-12-23",
+          "close": 90.23
+        },
+        {
+          "date": "2026-12-24",
+          "close": 90.11
+        },
+        {
+          "date": "2026-12-29",
+          "close": 88.09
         }
       ]
     },
@@ -280,26 +280,10 @@
       "id": "wti",
       "name": "WTI Crude",
       "unit": "USD/bbl",
-      "latest": 86.64,
-      "change": 2.17,
-      "changePct": 2.57,
+      "latest": 80.9,
+      "change": -1.52,
+      "changePct": -1.84,
       "series": [
-        {
-          "date": "2026-09-21",
-          "close": 96.97
-        },
-        {
-          "date": "2026-09-22",
-          "close": 96.41
-        },
-        {
-          "date": "2026-09-23",
-          "close": 93.38
-        },
-        {
-          "date": "2026-09-24",
-          "close": 95.88
-        },
         {
           "date": "2026-09-25",
           "close": 85.23
@@ -547,6 +531,22 @@
         {
           "date": "2026-12-22",
           "close": 86.64
+        },
+        {
+          "date": "2026-12-23",
+          "close": 84.02
+        },
+        {
+          "date": "2026-12-24",
+          "close": 83.18
+        },
+        {
+          "date": "2026-12-28",
+          "close": 82.42
+        },
+        {
+          "date": "2026-12-29",
+          "close": 80.9
         }
       ]
     }
