@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:50:26.992Z",
+  "generatedAt": "2026-12-30T01:54:55.565Z",
   "feeds": [
     {
       "id": "bbc-world",
@@ -47,7 +47,7 @@
       "id": "bbc-australia",
       "name": "BBC News",
       "ok": true,
-      "items": 18
+      "items": 17
     },
     {
       "id": "aljazeera",
@@ -133,13 +133,13 @@
       "id": "gnews-sahel",
       "name": "Google News",
       "ok": true,
-      "items": 8
+      "items": 7
     },
     {
       "id": "gnews-drc",
       "name": "Google News",
       "ok": true,
-      "items": 60
+      "items": 62
     },
     {
       "id": "gnews-yemen",
@@ -173,5 +173,5 @@
     }
   ],
   "totalArticles": 3000,
-  "newArticles": 575
+  "newArticles": 301
 }
