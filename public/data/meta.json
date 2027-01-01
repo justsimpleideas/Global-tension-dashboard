@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T21:55:38.868Z",
+  "generatedAt": "2027-01-01T02:49:45.158Z",
   "feeds": [
     {
       "id": "bbc-world",
       "name": "BBC News",
       "ok": true,
-      "items": 35
+      "items": 37
     },
     {
       "id": "bbc-africa",
@@ -35,7 +35,7 @@
       "id": "bbc-latin-america",
       "name": "BBC News",
       "ok": true,
-      "items": 19
+      "items": 18
     },
     {
       "id": "bbc-us-canada",
@@ -97,7 +97,7 @@
       "id": "allafrica",
       "name": "AllAfrica",
       "ok": true,
-      "items": 32
+      "items": 31
     },
     {
       "id": "gnews-russia-ukraine",
@@ -139,7 +139,7 @@
       "id": "gnews-drc",
       "name": "Google News",
       "ok": true,
-      "items": 58
+      "items": 63
     },
     {
       "id": "gnews-yemen",
@@ -173,5 +173,5 @@
     }
   ],
   "totalArticles": 3000,
-  "newArticles": 397
+  "newArticles": 202
 }
