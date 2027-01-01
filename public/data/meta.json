@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T11:21:20.822Z",
+  "generatedAt": "2027-01-01T19:59:00.298Z",
   "feeds": [
     {
       "id": "bbc-world",
       "name": "BBC News",
       "ok": true,
-      "items": 37
+      "items": 41
     },
     {
       "id": "bbc-africa",
@@ -23,25 +23,25 @@
       "id": "bbc-europe",
       "name": "BBC News",
       "ok": true,
-      "items": 23
+      "items": 25
     },
     {
       "id": "bbc-middle-east",
       "name": "BBC News",
       "ok": true,
-      "items": 30
+      "items": 31
     },
     {
       "id": "bbc-latin-america",
       "name": "BBC News",
       "ok": true,
-      "items": 18
+      "items": 19
     },
     {
       "id": "bbc-us-canada",
       "name": "BBC News",
       "ok": true,
-      "items": 24
+      "items": 25
     },
     {
       "id": "bbc-australia",
@@ -139,7 +139,7 @@
       "id": "gnews-drc",
       "name": "Google News",
       "ok": true,
-      "items": 77
+      "items": 87
     },
     {
       "id": "gnews-yemen",
@@ -162,9 +162,8 @@
     {
       "id": "gnews-korea",
       "name": "Google News",
-      "ok": false,
-      "items": 0,
-      "error": "Status code 429"
+      "ok": true,
+      "items": 100
     },
     {
       "id": "gnews-india-pakistan",
@@ -174,5 +173,5 @@
     }
   ],
   "totalArticles": 3000,
-  "newArticles": 428
+  "newArticles": 571
 }
